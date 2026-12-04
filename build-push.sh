@@ -2,7 +2,7 @@
 set -euo pipefail
 
 IMAGE=registry.rich0.org/public/docker-duplicity
-VERSION=1.0.0
+VERSION=1.1.0
 
 #regctl image copy  "${IMAGE}:latest" "${IMAGE}:previous"
 docker build . --pull --no-cache --tag "${IMAGE}:latest" --tag "${IMAGE}:${VERSION}"
